@@ -1,0 +1,25 @@
+:root {
+  --basic-purple: #2d2441;
+  --light-purple: #d6cde9;
+  --dk-purple-80op: #17151ccc;
+  --lighter-div: #595269;
+  --button: #281d48;
+}
+* {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+h1,
+h2,
+h3,
+header {
+  font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+}
