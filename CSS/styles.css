@@ -6,12 +6,17 @@
   --button: #281d48;
 }
 * {
-  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-family:
+    inter, "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   box-sizing: border-box;
 }
 
 html {
   font-size: 62.5%;
+}
+
+body {
+  background-color: var(--basic-purple);
 }
 
 h1,
@@ -21,5 +26,86 @@ header {
   font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/* ----------------HEADER------------------ */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-content: flex-end;
+  flex-wrap: wrap;
+  background-color: var(--dk-purple-80op);
+  height: 100px;
+  padding: 0 20px 7px 20px;
+  svg {
+    width: 36vw;
+    max-width: 200px;
+  }
+  img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
 nav {
+  display: none;
+  ul {
+    list-style: none;
+  }
+  a {
+    text-decoration: none;
+    color: var(--light-purple);
+  }
+}
+#header-icons {
+  display: flex;
+  gap: 17px;
+  align-items: flex-end;
+  padding-bottom: 6px;
+}
+
+@media (min-width: 768px) {
+  header {
+    padding-top: 13px;
+    padding-right: clamp(50px, 2vw, 96px);
+    padding-left: clamp(50px, 2vw, 96px);
+    align-content: center;
+
+    svg {
+      width: 11vw;
+      min-width: 120px;
+      align-content: center;
+    }
+  }
+
+  nav {
+    display: block;
+    flex: 1;
+    padding-right: 7vw;
+    align-content: center;
+    ul {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 100px;
+      padding: 0;
+      margin: 0;
+    }
+    img {
+      width: 24px;
+      height: 24px;
+    }
+    a {
+      font-size: clamp(1.4rem, 1vw, 2rem);
+      font-weight: 600;
+      color: var(--light-purple);
+      align-items: center;
+      display: flex;
+    }
+  }
+  #menu {
+    display: none;
+  }
+  #header-icons {
+    align-self: center;
+  }
 }
