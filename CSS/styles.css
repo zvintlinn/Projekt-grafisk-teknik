@@ -61,6 +61,14 @@ a {
   }
 }
 
+/* -------------------VIDEOBAKGRUND------------ */
+#bg-video {
+  z-index: -1;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
 /* ----------------HEADER------------------ */
 
 header {
@@ -151,6 +159,17 @@ footer {
 @media (min-width: 768px) {
   /* -------------------KLASSER------------------------ */
 
+  .footer-section {
+    h2 {
+      font-size: 2rem;
+    }
+    a {
+      font-size: 1.6rem;
+    }
+    p {
+      font-size: 1.6rem;
+    }
+  }
   /* ---------------------HEADER----------------------- */
   header {
     padding-top: 13px;
@@ -196,6 +215,8 @@ footer {
   #header-icons {
     align-self: center;
   }
+
+  /* ----------------------VIDEOBAKGRUND------------------- */
 
   /* -------------------------FOOTER------------------------ */
 
