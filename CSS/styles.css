@@ -115,7 +115,12 @@ footer {
   justify-content: center;
   gap: 32vw;
 }
+
 #footer-about {
+  display: none;
+}
+
+#footer-about-mobile {
   justify-self: center;
   padding: 4rem;
 }
@@ -194,18 +199,49 @@ footer {
 
   /* -------------------------FOOTER------------------------ */
 
-  #products-and-contact {
-    display: initial;
-    gap: unset;
+  footer {
+    position: relative;
+    padding: 4.5rem 18vw 0 18vw;
   }
 
   #footer-links {
-    display: block;
-    justify-content: space-around;
+    padding: 0 4vw 0 4vw;
   }
 
+  #products-and-contact {
+    justify-content: space-between;
+    gap: unset;
+  }
+
+  #footer-about-mobile {
+    display: none;
+  }
   #footer-about {
-    justify-self: unset;
-    padding: 0;
+    display: block;
+  }
+
+  hr {
+    max-width: 64vw;
+  }
+
+  #copyright {
+    text-align: center;
+    padding-top: 0;
+    justify-self: center;
+    padding: 2.7rem 0 1.2rem 0;
+  }
+  #copyright-and-some {
+    display: inline;
+    align-items: center;
+  }
+
+  #so-me {
+    position: absolute;
+    right: 34.2rem;
+    top: 23.5rem;
+    img {
+      width: 4rem;
+      margin: 0 1rem 0 1rem;
+    }
   }
 }
