@@ -23,7 +23,7 @@ h1,
 h2,
 h3 {
   font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  font-weight: 300;
+  font-weight: 800;
 }
 
 p,
@@ -59,6 +59,13 @@ a {
   li {
     margin: 1rem 0 1rem 0;
   }
+}
+
+.button {
+  background-color: var(--button);
+  color: var(--light-purple);
+  text-decoration: none;
+  border-radius: 1rem;
 }
 
 /* -------------------VIDEOBAKGRUND------------ */
@@ -104,6 +111,25 @@ nav {
   gap: 17px;
   align-items: flex-end;
   padding-bottom: 6px;
+}
+
+/* --------------------MAIN----------------------- */
+
+#quality {
+  text-align: center;
+  height: 45rem;
+  padding-top: 7vw;
+  h1 {
+    color: #fff;
+    font-size: clamp(2.4rem, 2.5vw, 4.8rem);
+    margin-bottom: 2.4vw;
+    margin-top: 0;
+  }
+  a {
+    font-size: clamp(1.4rem, 1.25vw, 2.4rem);
+    font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0.83em;
+  }
 }
 
 /* --------------------FOOTER---------------------- */
@@ -176,6 +202,7 @@ footer {
     padding-right: clamp(50px, 2vw, 96px);
     padding-left: clamp(50px, 2vw, 96px);
     align-content: center;
+    height: clamp(50px, 7vw, 100px);
 
     svg {
       width: 11vw;
