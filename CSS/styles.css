@@ -21,9 +21,44 @@ body {
 
 h1,
 h2,
-h3,
-header {
+h3 {
   font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 300;
+}
+
+p,
+a {
+  font-family: figtree, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 300;
+}
+
+/* ---------------------KLASSER----------------------- */
+
+.footer-section {
+  h2 {
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-top: 0;
+  }
+  a {
+    color: var(--light-purple);
+    font-size: 1.4rem;
+    margin: 0.4rem 0 0.4rem 0;
+    display: block;
+  }
+  p {
+    color: var(--light-purple);
+    font-size: 1.4rem;
+    margin: 0;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  li {
+    margin: 1rem 0 1rem 0;
+  }
 }
 
 /* ----------------HEADER------------------ */
@@ -63,7 +98,55 @@ nav {
   padding-bottom: 6px;
 }
 
+/* --------------------FOOTER---------------------- */
+
+footer {
+  background-color: var(--dk-purple-80op);
+  padding: 4rem;
+  hr {
+    height: 1px;
+    border: none;
+    background-color: var(--light-purple);
+  }
+}
+
+#products-and-contact {
+  display: flex;
+  justify-content: center;
+  gap: 32vw;
+}
+#footer-about {
+  justify-self: center;
+  padding: 4rem;
+}
+
+#adress {
+  margin-top: 1.4rem;
+}
+
+#copyright-and-some {
+  display: flex;
+  justify-content: center;
+}
+
+#copyright {
+  padding-top: 3rem;
+  p {
+    color: var(--light-purple);
+    font-size: 1.4rem;
+    margin: 0.5rem;
+  }
+}
+
+#so-me {
+  img {
+    width: 3rem;
+  }
+}
 @media (min-width: 768px) {
+  /* -------------------KLASSER------------------------ */
+
+  /* ---------------------HEADER----------------------- */
   header {
     padding-top: 13px;
     padding-right: clamp(50px, 2vw, 96px);
@@ -107,5 +190,22 @@ nav {
   }
   #header-icons {
     align-self: center;
+  }
+
+  /* -------------------------FOOTER------------------------ */
+
+  #products-and-contact {
+    display: initial;
+    gap: unset;
+  }
+
+  #footer-links {
+    display: block;
+    justify-content: space-around;
+  }
+
+  #footer-about {
+    justify-self: unset;
+    padding: 0;
   }
 }
