@@ -69,10 +69,28 @@ a {
 }
 
 .pic-with-title {
+  position: relative;
+  width: 100%;
+  object-fit: fill;
   h2 {
     color: #fff;
+    font-size: clamp(1.2rem, 3.4vw, 2rem);
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+    width: 100%;
+    text-align: center;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    opacity: 50%;
+    display: block;
+    object-fit: cover;
   }
 }
+
 /* -------------------VIDEOBAKGRUND------------ */
 #bg-video {
   z-index: -1;
@@ -125,16 +143,16 @@ nav {
 
 #quality {
   text-align: center;
-  height: 45rem;
-  padding-top: 7vw;
+  /* padding-bottom: 32vw; */
+  padding-top: 30vw;
   h1 {
     color: #fff;
-    font-size: clamp(2.4rem, 2.5vw, 4.8rem);
-    margin-bottom: 2.4vw;
+    font-size: clamp(1.4rem, 5.9vw, 2.4rem);
+    margin-bottom: 3.7vw;
     margin-top: 0;
   }
   a {
-    font-size: clamp(1.4rem, 1.25vw, 2.4rem);
+    font-size: clamp(1rem, 3.4vw, 1.4rem);
     font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     padding: 0.83em;
   }
@@ -143,7 +161,9 @@ nav {
 /* TRE BILDER MED RUBRIKER */
 
 #three-pics {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
 }
 
 /* --------------------FOOTER---------------------- */
@@ -273,8 +293,20 @@ footer {
     align-self: center;
   }
 
-  /* ----------------------VIDEOBAKGRUND------------------- */
+  /* ----------------------MAIN------------------- */
 
+  /* TITEL OCH KNAPP */
+  #quality {
+    height: 45rem;
+    padding-top: 7vw;
+    h1 {
+      font-size: clamp(2.4rem, 2.5vw, 4.8rem);
+      margin-bottom: 2.4vw;
+    }
+    a {
+      font-size: clamp(1.4rem, 1.25vw, 2.4rem);
+    }
+  }
   /* -------------------------FOOTER------------------------ */
 
   footer {
