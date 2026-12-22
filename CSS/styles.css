@@ -68,12 +68,18 @@ a {
   border-radius: 1rem;
 }
 
+.pic-with-title {
+  h2 {
+    color: #fff;
+  }
+}
 /* -------------------VIDEOBAKGRUND------------ */
 #bg-video {
   z-index: -1;
-  position: fixed;
-  top: 0;
-  width: 100%;
+  position: absolute;
+  height: 100vw;
+  width: 100vw;
+  object-fit: cover;
 }
 
 /* ----------------HEADER------------------ */
@@ -115,6 +121,8 @@ nav {
 
 /* --------------------MAIN----------------------- */
 
+/* TITEL OCH KNAPP */
+
 #quality {
   text-align: center;
   height: 45rem;
@@ -130,6 +138,12 @@ nav {
     font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     padding: 0.83em;
   }
+}
+
+/* TRE BILDER MED RUBRIKER */
+
+#three-pics {
+  display: flex;
 }
 
 /* --------------------FOOTER---------------------- */
@@ -195,6 +209,22 @@ footer {
     p {
       font-size: 1.6rem;
     }
+  }
+
+  .pic-with-title {
+    h2 {
+      font-size: clamp(1.4rem, 18vw, 3.6rem);
+    }
+  }
+
+  /* ------------------VIDEOBAKGRUND-------------------- */
+
+  #bg-video {
+    z-index: -1;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: unset;
   }
   /* ---------------------HEADER----------------------- */
   header {
