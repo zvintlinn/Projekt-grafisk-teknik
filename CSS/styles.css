@@ -24,10 +24,12 @@ h2,
 h3 {
   font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-weight: 800;
+  color: var(--light-purple);
 }
 
 p,
 a {
+  color: var(--light-purple);
   font-family: figtree, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-weight: 300;
 }
@@ -172,6 +174,27 @@ main {
   width: 100%;
 }
 
+/* SEKTION RUBRIK + TEXT */
+
+#index-textbox {
+  text-align: center;
+  padding: 10vw 7.5vw 10vw 7.5vw;
+  h2 {
+    color: #fff;
+    font-size: clamp(1.6rem, 4.9vw, 2rem);
+  }
+  p:first-of-type {
+    color: #fff;
+    font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(1.4rem, 3.9vw, 1.6rem);
+  }
+  p {
+    font-size: clamp(1.2rem, 3.4vw, 1.4rem);
+    max-width: 60ch;
+    justify-self: center;
+  }
+}
+
 /* --------------------FOOTER---------------------- */
 
 footer {
@@ -239,7 +262,7 @@ footer {
 
   .pic-with-title {
     h2 {
-      font-size: clamp(1.4rem, 18vw, 3.6rem);
+      font-size: clamp(1.4rem, 3vw, 3.6rem);
     }
   }
 
@@ -303,14 +326,27 @@ footer {
   /* TITEL OCH KNAPP */
   #quality {
     height: 23.33vw;
-    /* padding-top: 7vw; */
-    /* align-content: unset; */
     h1 {
       font-size: clamp(2.4rem, 2.5vw, 4.8rem);
       margin-bottom: 2.4vw;
     }
     a {
       font-size: clamp(1.4rem, 1.25vw, 2.4rem);
+    }
+  }
+
+  /* SEKTION RUBRIK + TEXT */
+
+  #index-textbox {
+    padding: 5.3vw 32vw 5.3vw 32vw;
+    h2 {
+      font-size: clamp(2rem, 1.8vw, 3.6rem);
+    }
+    p:first-of-type {
+      font-size: clamp(1.6rem, 1.2vw, 2.4rem);
+    }
+    p {
+      font-size: clamp(1.4rem, 0.8vw, 1.6rem);
     }
   }
   /* -------------------------FOOTER------------------------ */
