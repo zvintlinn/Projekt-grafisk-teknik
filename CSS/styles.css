@@ -108,7 +108,7 @@ header {
   align-content: flex-end;
   flex-wrap: wrap;
   background-color: var(--dk-purple-80op);
-  height: 100px;
+  height: 24.8vw;
   padding: 0 20px 7px 20px;
   svg {
     width: 36vw;
@@ -139,12 +139,18 @@ nav {
 
 /* --------------------MAIN----------------------- */
 
+main {
+  position: relative;
+}
 /* TITEL OCH KNAPP */
 
 #quality {
   text-align: center;
-  /* padding-bottom: 32vw; */
-  padding-top: 30vw;
+  height: 75.2vw;
+  align-content: center;
+  /* padding-top: 30vw; */
+  /* position: absolute;
+  top: 75.2vw; */
   h1 {
     color: #fff;
     font-size: clamp(1.4rem, 5.9vw, 2.4rem);
@@ -244,7 +250,7 @@ footer {
     position: absolute;
     top: 0;
     width: 100%;
-    height: unset;
+    height: 28.5vw;
   }
   /* ---------------------HEADER----------------------- */
   header {
@@ -252,11 +258,10 @@ footer {
     padding-right: clamp(50px, 2vw, 96px);
     padding-left: clamp(50px, 2vw, 96px);
     align-content: center;
-    height: clamp(50px, 7vw, 100px);
-
+    height: 5.208vw;
     svg {
       width: 11vw;
-      min-width: 120px;
+      min-width: 95px;
       align-content: center;
     }
   }
@@ -297,8 +302,9 @@ footer {
 
   /* TITEL OCH KNAPP */
   #quality {
-    height: 45rem;
-    padding-top: 7vw;
+    height: 23.33vw;
+    /* padding-top: 7vw; */
+    /* align-content: unset; */
     h1 {
       font-size: clamp(2.4rem, 2.5vw, 4.8rem);
       margin-bottom: 2.4vw;
