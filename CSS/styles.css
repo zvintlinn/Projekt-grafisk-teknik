@@ -108,6 +108,14 @@ a {
   }
 }
 
+.product-section {
+  background-color: var(--dk-purple-80op);
+  border-radius: 10px;
+  margin: 3vw;
+  padding: 3vw;
+  display: flex;
+}
+
 /* -------------------VIDEOBAKGRUND------------ */
 #bg-video {
   z-index: -1;
@@ -155,6 +163,10 @@ nav {
 }
 
 /* --------------------MAIN----------------------- */
+
+/* ========================
+    INDEX
+   ======================== */
 
 main {
   position: relative;
@@ -221,6 +233,28 @@ main {
   align-items: center;
 }
 
+/* ========================
+    PRODUKTER
+   ======================== */
+
+/* öVERSTA TEXTEN */
+
+#products-intro {
+  padding: 15vw 6.2vw 15vw 6.2vw;
+  h1 {
+    color: #fff;
+    font-size: clamp(2rem, 7vw, 3.2rem);
+  }
+  p {
+    font-size: clamp(1.4rem, 4vw, 1.6rem);
+  }
+}
+
+/* PRODUKTBILDER */
+
+#guitar-pic {
+  width: 28vw;
+}
 /* --------------------FOOTER---------------------- */
 
 footer {
@@ -415,7 +449,7 @@ footer {
 
   #so-me {
     position: absolute;
-    right: 34.2rem;
+    right: 17.8vw;
     top: 23.5rem;
     img {
       width: 4rem;
