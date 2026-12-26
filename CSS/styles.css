@@ -152,6 +152,13 @@ a {
   }
 }
 
+.description {
+  display: none;
+}
+
+.table {
+  display: none;
+}
 /* -------------------VIDEOBAKGRUND------------ */
 #bg-video {
   z-index: -1;
@@ -355,6 +362,71 @@ footer {
   .pic-with-title {
     h2 {
       font-size: clamp(1.4rem, 3vw, 3.6rem);
+    }
+  }
+
+  .product-card {
+    margin: 3vw;
+    padding: 3vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    img {
+      width: 10vw;
+      max-width: none;
+    }
+
+    p,
+    a,
+    h2 {
+      color: #fff;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 5vw, 4rem);
+    }
+    p {
+      font-size: clamp(1.4rem, 4vw, 2.4rem);
+      font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0.9vw 0 2.6vw 0;
+    }
+
+    a {
+      font-size: clamp(1.2rem, 3.4vw, 2rem);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 1rem;
+      padding: 1.6rem 1.9rem 1.6rem 0.9rem;
+      img {
+        width: 2.9vw;
+        min-width: 1.5rem;
+        max-width: 2rem;
+      }
+    }
+  }
+
+  .product-card .description {
+    display: block;
+    max-width: 65ch;
+    font-size: clamp(1.4rem, 4vw, 1.8rem);
+  }
+
+  .product-card .table {
+    display: block;
+    th {
+      font-size: clamp(1.6rem, 5vw, 4rem);
+      color: #fff;
+      padding-bottom: 6.3rem;
+      text-align: left;
+    }
+    td {
+      color: #fff;
+      font-size: clamp(1.2rem, 3.4vw, 2rem);
+      border-bottom: 1px solid #fff;
+      padding: 0.67vw 0 0.67vw 3.7vw;
+      width: 25vw;
     }
   }
 
