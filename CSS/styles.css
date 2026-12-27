@@ -396,14 +396,20 @@ footer {
     }
   }
 
+  .initial-info {
+    padding-left: 2rem;
+  }
+
   .product-card .description {
     display: block;
     max-width: 50ch;
     font-size: clamp(1.4rem, 2vw, 1.8rem);
+    color: var(--light-purple);
   }
 
   .product-card .table {
     display: block;
+    padding-right: 2rem;
     th {
       font-size: clamp(1.6rem, 3vw, 3.2rem);
       color: #fff;
