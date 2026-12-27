@@ -372,6 +372,7 @@ footer {
   .product-card {
     min-height: 50rem;
     position: relative;
+    margin: 3vw 5.78vw 3vw 5.78vw;
     img {
       width: 10vw;
       min-width: 15rem;
