@@ -298,6 +298,41 @@ main {
 
 /* PRODUKTBILDER */
 
+/* ========================
+    ENSKILD PRODUKTSIDA
+   ======================== */
+
+#main-div {
+  background-color: var(--dk-purple-80op);
+}
+
+/* BILD */
+
+#product-picture-mobile {
+  transform: rotate(90deg);
+}
+#product-picture-desktop {
+  display: none;
+}
+
+#title-pic-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  p {
+    color: #fff;
+  }
+}
+
+#price {
+  font-size: clamp(1.4rem, 5vw, 2rem);
+  font-weight: 500;
+  span {
+    font-size: clamp(1.4rem, 5vw, 1.2rem);
+    font-style: italic;
+    font-weight: 300;
+  }
+}
 /* --------------------FOOTER---------------------- */
 
 footer {
