@@ -370,46 +370,25 @@ footer {
   }
 
   .product-card {
-    margin: 3vw;
-    padding: 3vw;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+    min-height: 50rem;
     position: relative;
     img {
       width: 10vw;
-      max-width: none;
-    }
-
-    p,
-    a,
-    h2 {
-      color: #fff;
-      margin: 0;
+      min-width: 15rem;
     }
 
     h2 {
-      font-size: clamp(1.6rem, 5vw, 4rem);
+      font-size: clamp(1.6rem, 4vw, 4rem);
     }
     p {
-      font-size: clamp(1.4rem, 4vw, 2.4rem);
-      font-family: inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      font-size: clamp(1.4rem, 2.5vw, 2.4rem);
       margin: 0.9vw 0 2.6vw 0;
     }
 
     a {
-      font-size: clamp(1.2rem, 3.4vw, 2rem);
       display: none;
-      align-items: flex-end;
-      justify-content: center;
-      gap: 1rem;
-      padding: 1.6rem 1.9rem 1.6rem 0.9rem;
-      img {
-        width: 2.9vw;
-        min-width: 1.5rem;
-        max-width: 2rem;
-      }
     }
+
     div {
       display: flex;
       align-items: flex-start;
@@ -420,20 +399,20 @@ footer {
   .product-card .description {
     display: block;
     max-width: 50ch;
-    font-size: clamp(1.4rem, 4vw, 1.8rem);
+    font-size: clamp(1.4rem, 2vw, 1.8rem);
   }
 
   .product-card .table {
     display: block;
     th {
-      font-size: clamp(1.6rem, 5vw, 4rem);
+      font-size: clamp(1.6rem, 3vw, 3.2rem);
       color: #fff;
       padding-bottom: 6.3rem;
       text-align: left;
     }
     td {
       color: #fff;
-      font-size: clamp(1.2rem, 3.4vw, 2rem);
+      font-size: clamp(1.2rem, 2vw, 2rem);
       border-bottom: 1px solid #fff;
       padding: 0.67vw 0 0.67vw 3.7vw;
       width: 25vw;
@@ -441,13 +420,13 @@ footer {
   }
 
   .product-card .pcb-desktop {
-    font-size: clamp(1.2rem, 3.4vw, 2rem);
+    font-size: clamp(1.2rem, 2vw, 2rem);
     font-weight: 500;
     display: flex;
     align-items: flex-end;
     justify-content: center;
     gap: 1rem;
-    padding: 2.3rem 2.7rem 2.3rem 3.1rem;
+    padding: 1.2vw 1.4vw 1.2vw 1.6vw;
     background-color: var(--button);
     color: #fff;
     text-decoration: none;
@@ -518,6 +497,10 @@ footer {
 
   /* ----------------------MAIN------------------- */
 
+  /* ========================
+    INDEX
+   ======================== */
+
   /* TITEL OCH KNAPP */
   #quality {
     height: 23.33vw;
@@ -542,6 +525,24 @@ footer {
     }
     p {
       font-size: clamp(1.4rem, 0.8vw, 1.6rem);
+    }
+  }
+
+  /* ========================
+    PRODUKTER
+   ======================== */
+
+  /* öVERSTA TEXTEN */
+
+  #products-intro {
+    padding: 5.8vw 6.2vw 3.4vw 6.2vw;
+    h1 {
+      color: #fff;
+      font-size: clamp(2rem, 7vw, 4.8rem);
+    }
+    p {
+      font-size: clamp(1.4rem, 4vw, 1.8rem);
+      max-width: 50ch;
     }
   }
   /* -------------------------FOOTER------------------------ */
