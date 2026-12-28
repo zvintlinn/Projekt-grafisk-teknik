@@ -338,7 +338,7 @@ main {
   font-size: clamp(1.4rem, 5vw, 2rem);
   font-weight: 500;
   span {
-    font-size: clamp(1.4rem, 5vw, 1.2rem);
+    font-size: clamp(1rem, 5vw, 1.2rem);
     font-style: italic;
     font-weight: 300;
   }
@@ -595,6 +595,51 @@ footer {
     p {
       font-size: clamp(1.4rem, 4vw, 1.8rem);
       max-width: 50ch;
+    }
+  }
+
+  /* ========================
+    ENSKILD PRODUKTSIDA
+   ======================== */
+
+  #main-div {
+    padding: 3.5vw 12.6vw 3.5vw 12.6vw;
+    margin: 3vw 5.8vw 3vw 5.8vw;
+  }
+
+  /* BILD */
+
+  #product-picture-desktop {
+    display: initial;
+    width: 30vw;
+  }
+
+  #product-picture-mobile {
+    display: none;
+  }
+
+  /* DIV FÖR FLEX */
+
+  #desktop-top-flex {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* HÖGERKOLUMN FLEX */
+
+  #title-pic-price {
+    display: initial;
+    padding-left: 4vw;
+    h1 {
+      margin-bottom: 3rem;
+      font-size: clamp(2rem, 2vw, 3.6rem);
+    }
+  }
+
+  #price {
+    font-size: clamp(1.4rem, 5vw, 3.6rem);
+    span {
+      font-size: clamp(1.2rem, 5vw, 1.4rem);
     }
   }
   /* -------------------------FOOTER------------------------ */
