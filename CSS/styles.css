@@ -168,6 +168,7 @@ a {
   h2 {
     color: #fff;
     font-size: clamp(1.2rem, 4vw, 1.6rem);
+    margin-top: 3.5rem;
   }
 
   div {
@@ -379,6 +380,21 @@ main {
     font-style: italic;
     font-weight: 300;
   }
+}
+
+/* KNAPP TILL VARUKORG */
+
+#add-to-cart {
+  width: 71vw;
+  max-width: 28.4rem;
+  height: 8.7vw;
+  max-height: 3.5rem;
+  border-radius: 5rem;
+  border: transparent;
+  font-size: clamp(1rem, 5vw, 1.6rem);
+  color: var(--basic-purple);
+  font-weight: 500;
+  margin-top: 1.5rem;
 }
 /* --------------------FOOTER---------------------- */
 
@@ -649,6 +665,7 @@ footer {
   #product-picture-desktop {
     display: initial;
     width: 30vw;
+    padding-top: 5.6vw;
   }
 
   #product-picture-mobile {
@@ -678,6 +695,15 @@ footer {
     span {
       font-size: clamp(1.2rem, 5vw, 1.4rem);
     }
+  }
+
+  #add-to-cart {
+    margin-top: clamp(4rem, 5vw, 8rem);
+    width: 23.4vw;
+    max-width: initial;
+    height: 2.9vw;
+    max-height: initial;
+    font-size: clamp(1rem, 1.5vw, 2rem);
   }
   /* -------------------------FOOTER------------------------ */
 
@@ -724,6 +750,14 @@ footer {
     img {
       width: 4rem;
       margin: 0 1rem 0 1rem;
+    }
+  }
+}
+
+@media (min-width: 1330px) {
+  .radio-alts {
+    div {
+      display: flex;
     }
   }
 }
