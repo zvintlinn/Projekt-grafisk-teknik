@@ -304,13 +304,13 @@ main {
 
 #main-div {
   background-color: var(--dk-purple-80op);
+  margin: 7.2vw 3vw 3vw 3vw;
+  padding: 7.5vw 4.2vw 16vw 4.2vw;
+  border-radius: 1rem;
 }
 
 /* BILD */
 
-#product-picture-mobile {
-  transform: rotate(90deg);
-}
 #product-picture-desktop {
   display: none;
 }
@@ -319,6 +319,16 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.4rem);
+    color: #fff;
+    margin-top: 0;
+    margin-bottom: 7.5vw;
+  }
+  img {
+    /* padding: 1.6vw; */
+    width: 76.6vw;
+  }
   p {
     color: #fff;
   }
