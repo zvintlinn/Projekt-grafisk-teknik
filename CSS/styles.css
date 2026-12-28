@@ -345,6 +345,11 @@ main {
   border-radius: 1rem;
 }
 
+#main-flex {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
 /* BILD */
 
 #product-picture-desktop {
@@ -394,7 +399,39 @@ main {
   font-size: clamp(1rem, 5vw, 1.6rem);
   color: var(--basic-purple);
   font-weight: 500;
-  margin-top: 1.5rem;
+  margin-top: 3rem;
+}
+
+/* ACCORDIONS */
+
+#accordions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3.7rem;
+  button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 85.5vw;
+    max-width: 40rem;
+    height: 9.2vw;
+    max-height: 4.5rem;
+    font-size: clamp(1rem, 5vw, 1.4rem);
+    font-weight: 500;
+    text-align: left;
+    background-color: var(--basic-purple);
+    color: var(--light-purple);
+    border: none;
+    border-radius: 1rem;
+    margin: 0.25rem 0 0.25rem 0;
+    padding-left: 2rem;
+    padding-right: 2rem;
+
+    img {
+      width: 1.8rem;
+    }
+  }
 }
 /* --------------------FOOTER---------------------- */
 
@@ -674,7 +711,7 @@ footer {
 
   /* DIV FÖR FLEX */
 
-  #desktop-top-flex {
+  #main-flex {
     display: grid;
     grid-template-columns: 1fr 1fr;
   }
@@ -704,6 +741,21 @@ footer {
     height: 2.9vw;
     max-height: initial;
     font-size: clamp(1rem, 1.5vw, 2rem);
+  }
+
+  #accordions {
+    button {
+      width: 30vw;
+      max-width: initial;
+      height: 3.3vw;
+      max-height: initial;
+      font-size: clamp(1rem, 1.8vw, 1.8rem);
+      padding-left: 3.8rem;
+      padding-right: 3.8rem;
+      img {
+        width: 2.5rem;
+      }
+    }
   }
   /* -------------------------FOOTER------------------------ */
 

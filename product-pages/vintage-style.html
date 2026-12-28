@@ -159,22 +159,36 @@
     <main>
       <div id="main-div">
         <!-- INNEHÅLLS-DIV -->
-        <div id="desktop-top-flex">
+        <div id="main-flex">
           <!-- BILD DESKTOP -->
-          <picture
-            ><source
-              srcset="
-                ../images/cutouts/vintage/rotate/light-guitar-org.webp     220w,
-                ../images/cutouts/vintage/rotate/light-guitar-org-128.webp 128w
-              "
-              type="image/webp"
-              sizes="30vw" />
-            <img
-              src="../images/cutouts/vintage/rotate/light-guitar-org.png"
-              alt="vit elgitarr med grönt plektrumskydd"
-              loading="lazy"
-              id="product-picture-desktop"
-          /></picture>
+          <div>
+            <picture
+              ><source
+                srcset="
+                  ../images/cutouts/vintage/rotate/light-guitar-org.webp     220w,
+                  ../images/cutouts/vintage/rotate/light-guitar-org-128.webp 128w
+                "
+                type="image/webp"
+                sizes="30vw" />
+              <img
+                src="../images/cutouts/vintage/rotate/light-guitar-org.png"
+                alt="vit elgitarr med grönt plektrumskydd"
+                loading="lazy"
+                id="product-picture-desktop"
+            /></picture>
+            <div id="accordions">
+              <button>Beskrivning <img src="../icons/add.svg" alt="" /></button>
+              <div></div>
+              <button>
+                Specifikationer <img src="../icons/add.svg" alt="" />
+              </button>
+              <div></div>
+              <button>
+                Leverans och retur <img src="../icons/add.svg" alt="" />
+              </button>
+              <div></div>
+            </div>
+          </div>
 
           <!-- SEKTION INFO -->
           <section id="info-section">
