@@ -163,6 +163,41 @@ a {
 .product-card .pcb-desktop {
   display: none;
 }
+
+.radio-alts {
+  h2 {
+    color: #fff;
+    font-size: clamp(1.2rem, 4vw, 1.6rem);
+  }
+
+  div {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+  input {
+    display: none;
+  }
+  label {
+    color: #fff;
+    font-size: clamp(1.2rem, 3.4vw, 1.4rem);
+    font-weight: 300;
+    border: 1px solid var(--light-purple);
+    width: 24.4vw;
+    max-width: 9.8rem;
+    height: 8.2vw;
+    max-height: 3.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+  label:hover {
+    color: var(--basic-purple);
+    background-color: var(--light-purple);
+    font-weight: 500;
+  }
+}
 /* -------------------VIDEOBAKGRUND------------ */
 #bg-video {
   z-index: -1;
@@ -315,7 +350,9 @@ main {
   display: none;
 }
 
-#title-pic-price {
+/* INFO */
+
+#info-section {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -627,7 +664,7 @@ footer {
 
   /* HÖGERKOLUMN FLEX */
 
-  #title-pic-price {
+  #info-section {
     display: initial;
     padding-left: 4vw;
     h1 {
