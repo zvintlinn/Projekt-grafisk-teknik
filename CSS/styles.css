@@ -199,6 +199,24 @@ a {
     font-weight: 500;
   }
 }
+
+.accordion-open {
+  display: none;
+  width: 85.5vw;
+  max-width: 40rem;
+  background-color: var(--light-purple);
+  border-radius: 1rem;
+  p {
+    color: var(--basic-purple);
+    font-size: clamp(1.4rem, 5.9vw, 1.4rem);
+    padding: 1.5rem;
+    font-weight: 400;
+  }
+  a {
+    color: var(--basic-purple);
+    font-weight: 400;
+  }
+}
 /* -------------------VIDEOBAKGRUND------------ */
 #bg-video {
   z-index: -1;
@@ -341,7 +359,7 @@ main {
 #main-div {
   background-color: var(--dk-purple-80op);
   margin: 7.2vw 3vw 3vw 3vw;
-  padding: 7.5vw 4.2vw 16vw 4.2vw;
+  padding: 7.5vw 4.2vw 7.5vw 4.2vw;
   border-radius: 1rem;
 }
 
@@ -431,6 +449,21 @@ main {
     img {
       width: 1.8rem;
     }
+  }
+}
+
+/* GALLERI */
+
+#gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 85.5vw;
+  place-items: center;
+  justify-self: center;
+  margin-top: 8vw;
+  img {
+    width: 41vw;
+    padding-bottom: 1.8vw;
   }
 }
 /* --------------------FOOTER---------------------- */
@@ -579,6 +612,14 @@ footer {
       width: 2.9vw;
       min-width: 1.5rem;
       max-width: 2rem;
+    }
+  }
+
+  .accordion-open {
+    width: 30vw;
+    max-width: none;
+    p {
+      font-size: clamp(1rem, 1.8vw, 1.6rem);
     }
   }
 
@@ -744,6 +785,8 @@ footer {
   }
 
   #accordions {
+    margin-top: 10rem;
+
     button {
       width: 30vw;
       max-width: initial;
@@ -755,6 +798,17 @@ footer {
       img {
         width: 2.5rem;
       }
+    }
+  }
+
+  /* GALLERI */
+
+  #gallery {
+    width: 64vw;
+    margin-top: 5vw;
+
+    img {
+      width: 29.5vw;
     }
   }
   /* -------------------------FOOTER------------------------ */

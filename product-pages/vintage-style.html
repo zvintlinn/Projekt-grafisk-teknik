@@ -139,13 +139,13 @@
       </a>
       <nav>
         <ul>
-          <li><a href="index.html">Hem</a></li>
+          <li><a href="../index.html">Hem</a></li>
           <li>
-            <a href="products.html"
+            <a href="../products.html"
               ><span>Produkter</span> <img src="../icons/arrow-down.svg" alt=""
             /></a>
           </li>
-          <li><a href="about.html">Om företaget</a></li>
+          <li><a href="../about.html">Om företaget</a></li>
         </ul>
       </nav>
       <div id="header-icons">
@@ -177,16 +177,31 @@
                 id="product-picture-desktop"
             /></picture>
             <div id="accordions">
-              <button>Beskrivning <img src="../icons/add.svg" alt="" /></button>
-              <div></div>
-              <button>
-                Specifikationer <img src="../icons/add.svg" alt="" />
+              <button class="accordion-btn">
+                Beskrivning <img src="../icons/add.svg" alt="" />
               </button>
-              <div></div>
-              <button>
+              <div class="accordion-open">
+                <p>
+                  Vintage style är en gitarr som direkt för dina tankar tillbaka
+                  till 50- och 60-talet. Med finjusterad teknik har vi gjort
+                  vårt bästa för att skapa en gitarr med ett klassiskt sound men
+                  i en modern tappning. Varje gitarr levereras med en helt unik
+                  relic för att ytterligare förstärka känslan av en äldre,
+                  välspelad gitarr.
+                </p>
+              </div>
+              <button class="accordion-btn">
                 Leverans och retur <img src="../icons/add.svg" alt="" />
               </button>
-              <div></div>
+              <div class="accordion-open">
+                <p>
+                  Alla gitarrer levereras med fri frakt av valfritt fraktbolag.
+                </p>
+                <p>
+                  Returer är möjliga upp till 30 dagar efter leverans, kontakta
+                  oss på <a href="mailto:kontakt@saile.se">kontakt@saile.se</a>.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -249,6 +264,65 @@
             </div>
             <button id="add-to-cart">Lägg i varukorgen</button>
           </section>
+        </div>
+        <div id="gallery">
+          <!-- Bild 1 -->
+          <div>
+            <picture
+              ><source
+                srcset="
+                  ../images/gallery/vintage/one-1500.avif 1500w,
+                  ../images/gallery/vintage/one-600.avif   600w
+                "
+                type="image/avif"
+                sizes="(min-width: 768px) 40vw, 50vw" />
+              <img
+                src="../images/gallery/vintage/one-1500.jpg"
+                alt="närbild på plektrumskydd och strängar"
+            /></picture>
+          </div>
+          <div>
+            <picture
+              ><source
+                srcset="
+                  ../images/gallery/vintage/two-1500.avif 1500w,
+                  ../images/gallery/vintage/two-600.avif   600w
+                "
+                type="image/avif"
+                sizes="(min-width: 768px) 40vw, 50vw" />
+              <img
+                src="../images/gallery/vintage/two-1500.jpg"
+                alt="närbild på nästan hela kroppen rakt ovanifrån"
+            /></picture>
+          </div>
+          <div>
+            <picture
+              ><source
+                srcset="
+                  ../images/gallery/vintage/three-1500.avif 1500w,
+                  ../images/gallery/vintage/three-600.avif   600w
+                "
+                type="image/avif"
+                sizes="(min-width: 768px) 40vw, 50vw" />
+              <img
+                src="../images/gallery/vintage/three-1500.jpg"
+                alt="närbild på gitarrhuvudet"
+            /></picture>
+          </div>
+          <div>
+            <picture
+              ><source
+                srcset="
+                  ../images/gallery/vintage/four-1500.avif 1500w,
+                  ../images/gallery/vintage/four-600.avif   600w
+                "
+                type="image/avif"
+                sizes="(min-width: 768px) 40vw, 50vw" />
+              <img
+                src="../images/gallery/vintage/four-1500.jpg"
+                alt="hela gitarren sett underifrån"
+            /></picture>
+          </div>
         </div>
       </div>
     </main>
