@@ -418,6 +418,7 @@ main {
   color: var(--basic-purple);
   font-weight: 500;
   margin-top: 3rem;
+  cursor: pointer;
 }
 
 /* ACCORDIONS */
@@ -449,6 +450,10 @@ main {
     img {
       width: 1.8rem;
     }
+  }
+  button:hover {
+    background-color: var(--lighter-div);
+    cursor: pointer;
   }
 }
 
