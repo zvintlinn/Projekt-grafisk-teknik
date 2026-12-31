@@ -255,6 +255,10 @@ nav {
     text-decoration: none;
     color: var(--light-purple);
   }
+  a:hover {
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+  }
 }
 #header-icons {
   display: flex;
@@ -262,7 +266,9 @@ nav {
   align-items: flex-end;
   padding-bottom: 6px;
   position: relative;
-  cursor: pointer;
+  img:hover {
+    cursor: pointer;
+  }
 }
 
 #searchbox {
