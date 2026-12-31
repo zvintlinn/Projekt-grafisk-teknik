@@ -261,6 +261,18 @@ nav {
   gap: 17px;
   align-items: flex-end;
   padding-bottom: 6px;
+  position: relative;
+}
+
+#searchbox {
+  /* display: flex; */
+  display: none;
+  position: absolute;
+  top: 16vh;
+  right: 1vw;
+  button {
+    font-size: clamp(1.4rem, 2vw, 1.4rem);
+  }
 }
 
 /* --------------------MAIN----------------------- */
@@ -898,6 +910,10 @@ footer {
     align-self: center;
   }
 
+  #searchbox {
+    top: 4.5vw;
+  }
+
   /* ----------------------MAIN------------------- */
 
   /* ========================
@@ -1101,5 +1117,9 @@ footer {
       width: 35vw;
       margin: 1vw 0 3vw 0;
     }
+  }
+  #searchbox {
+    top: 0.3vw;
+    right: 6vw;
   }
 }
