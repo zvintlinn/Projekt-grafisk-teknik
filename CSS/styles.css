@@ -262,6 +262,7 @@ nav {
   align-items: flex-end;
   padding-bottom: 6px;
   position: relative;
+  cursor: pointer;
 }
 
 #searchbox {
