@@ -155,6 +155,10 @@
       </div>
     </header>
     <main>
+      <section id="quality">
+        <h1>Kvalitet sedan 2026</h1>
+        <a href="products.html" class="button">Utforska våra gitarrer</a>
+      </section>
       <section id="cart">
         <div id="title-close">
           <h2>Varukorg</h2>
@@ -179,17 +183,13 @@
             <h2>Saile Vintage style</h2>
 
             <p>28 000kr</p>
-            <!-- <ul>
-              <li>Snowmint</li>
-              <li>Rosewood</li>
-              <li>Soft V</li>
-            </ul> -->
+
             <div id="specs-and-number">
               <p>Snowmint / Rosewood / Soft V</p>
               <div>
-                <button><img src="icons/remove.svg" alt="" /></button>
+                <button><img src="icons/remove.svg" alt="ta bort en" /></button>
                 <p>1</p>
-                <button><img src="icons/add.svg" alt="" /></button>
+                <button><img src="icons/add.svg" alt="lägg till en" /></button>
               </div>
             </div>
             <button id="delete">
@@ -201,10 +201,43 @@
           <p>Total:</p>
           <p>28 000 kr</p>
         </div>
-      </section>
-      <section id="quality">
-        <h1>Kvalitet sedan 2026</h1>
-        <a href="products.html" class="button">Utforska våra gitarrer</a>
+        <h2>Leveransuppgifter</h2>
+
+        <form id="delivery">
+          <fieldset>
+            <legend>Namn</legend>
+
+            <label for="first-name">
+              Förnamn: <input type="text" id="first-name" />
+            </label>
+
+            <label for="last-name">
+              Efternamn:<input type="text" id="last-name" />
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Adress</legend>
+
+            <label for="street">
+              Adress:<input type="text" id="street" />
+            </label>
+
+            <label for="post-code">
+              Postnummer:<input type="number" id="post-code" />
+            </label>
+
+            <label for="city"> Ort:<input type="text" id="city" /> </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Kontaktuppgifter</legend>
+
+            <label for="tel">Telefon:<input type="tel" id="tel" /></label>
+            <label for="mail">E-post:<input type="email" id="mail" /></label>
+          </fieldset>
+          <button type="submit" class="button">Beställ och betala</button>
+        </form>
       </section>
       <div id="three-pics">
         <section class="pic-with-title">
