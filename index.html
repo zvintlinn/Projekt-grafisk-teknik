@@ -155,6 +155,51 @@
       </div>
     </header>
     <main>
+      <section id="cart">
+        <div id="title-close">
+          <h2>Varukorg</h2>
+          <button><img src="icons/close.svg" alt="stäng" /></button>
+        </div>
+        <section class="product-in-cart">
+          <picture
+            ><source
+              srcset="
+                images/cutouts/vintage/light-guitar-org.webp     440w,
+                images/cutouts/vintage/light-guitar-org-680.webp 250w
+              "
+              type="image/webp"
+              sizes="(min-width:768px) 10vw, 28vw" />
+            <img
+              src="images/cutouts/vintage/light-guitar-org.png"
+              alt="vit elgitarr med grönt plektrumskydd"
+              loading="lazy"
+          /></picture>
+
+          <section>
+            <h2>Saile Vintage style</h2>
+
+            <p>28 000kr</p>
+            <!-- <ul>
+              <li>Snowmint</li>
+              <li>Rosewood</li>
+              <li>Soft V</li>
+            </ul> -->
+            <div id="specs-and-number">
+              <p>Snowmint / Rosewood / Soft V</p>
+              <div>
+                <button><img src="icons/remove.svg" alt="" /></button>
+                <p>1</p>
+                <button><img src="icons/add.svg" alt="" /></button>
+              </div>
+            </div>
+            <img src="icons/delete.svg" alt="ta bort" id="delete" />
+          </section>
+        </section>
+        <div id="total">
+          <p>Total:</p>
+          <p>28 000 kr</p>
+        </div>
+      </section>
       <section id="quality">
         <h1>Kvalitet sedan 2026</h1>
         <a href="products.html" class="button">Utforska våra gitarrer</a>

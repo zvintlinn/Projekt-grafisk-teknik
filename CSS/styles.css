@@ -265,6 +265,123 @@ nav {
 
 /* --------------------MAIN----------------------- */
 
+#cart {
+  background-color: var(--lighter-div);
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  height: 100vh;
+  width: 30vw;
+  padding: 1.3vw;
+  overflow: scroll;
+}
+
+#title-close {
+  display: flex;
+  justify-content: space-between;
+  h2 {
+    font-size: clamp(1.4rem, 5.9vw, 2.4rem);
+    color: #fff;
+  }
+  img {
+    width: 3rem;
+  }
+  button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+.product-in-cart {
+  display: flex;
+  gap: 1vw;
+  background-color: var(--dk-purple-80op);
+  padding: 1vw;
+  border-radius: 1rem;
+  section {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+    place-items: center;
+  }
+  img {
+    width: 3vw;
+    margin-left: 1vw;
+    margin-right: 1vw;
+  }
+  h2 {
+    font-size: clamp(1.4rem, 2vw, 1.8rem);
+    margin: 0;
+    justify-self: flex-start;
+  }
+  ul {
+    padding: 0;
+    align-self: flex-start;
+  }
+  li {
+    font-size: clamp(1.4rem, 2vw, 1.6rem);
+    color: #fff;
+  }
+  p {
+    font-size: clamp(1.4rem, 2vw, 1.6rem);
+    margin: 0;
+    padding-right: 1vw;
+    justify-self: flex-end;
+  }
+}
+
+#delete {
+  width: 3rem;
+  justify-self: flex-end;
+  margin-right: 1.8vw;
+  /* margin-bottom: 1.5vw; */
+}
+
+#total {
+  display: flex;
+  padding-left: 1vw;
+  gap: 1vw;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  p {
+    font-weight: 500;
+    color: #fff;
+  }
+}
+
+#specs-and-number {
+  align-self: flex-start;
+  div {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5vw;
+    background-color: var(--light-purple);
+    width: fit-content;
+    p {
+      color: var(--basic-purple);
+      font-weight: 400;
+    }
+  }
+  img {
+    width: 2.4rem;
+    filter: invert(100%);
+    margin-left: 0;
+    margin-right: 0;
+  }
+  button {
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  p {
+    padding: 0;
+    font-size: clamp(1.2rem, 2vw, 1.4rem);
+  }
+}
 /* ========================
     INDEX
    ======================== */
